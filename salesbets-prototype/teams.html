@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang='en'>
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Teams - SalesBets</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+    <style>
+        body{font-family:'Poppins',sans-serif;}
+    </style>
+</head>
+
+<body class='bg-gray-50 text-gray-900'>
+    <header class="bg-gradient-to-b from-[#05102a] to-[#071635] text-white">
+        <div class="max-w-6xl mx-auto flex items-center justify-between p-4">
+            <a href="index.html" class="text-2xl font-bold text-orange-400">SalesBets</a>
+            <nav class="hidden lg:flex space-x-6" aria-label="Main navigation">
+                <a class="hover:underline" href="index.html">Home</a>
+                <a class="hover:underline" href="salesbets-athlete.html">Athletes</a>
+                <a class="hover:underline" href="teams.html">Teams</a>
+                <a class="hover:underline" href="apps.html">Apps</a>
+                <a class="hover:underline" href="ownership.html">Ownership</a>
+                <a class="hover:underline" href="contact.html">Contact</a>
+            </nav>
+            <div class="lg:hidden">
+                <button id="nav-toggle" class="px-3 py-2 bg-orange-400 text-white rounded">Menu</button>
+            </div>
+        </div>
+        <div id="nav-menu" class="hidden lg:hidden bg-[#0b1830]">
+            <div class="p-4 space-y-2">
+                <a class="block" href="index.html">Home</a>
+                <a class="block" href="salesbets-athlete.html">Athletes</a>
+                <a class="block" href="teams.html">Teams</a>
+                <a class="block" href="apps.html">Apps</a>
+                <a class="block" href="ownership.html">Ownership</a>
+                <a class="block" href="contact.html">Contact</a>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section class="hero-bg text-white" style="background-image:url('assets/hero.jpg')">
+            <div class="max-w-6xl mx-auto py-24 px-6">
+                <h1 class="text-4xl md:text-5xl font-extrabold" data-aos="fade-up">Teams</h1>
+                <p class="mt-4 text-lg text-gray-200 max-w-2xl" data-aos="fade-up" data-aos-delay="100">All seven teams in the league. Tap to visit each official site.</p>
+                <div class="mt-6" data-aos="fade-up" data-aos-delay="200">
+                </div>
+            </div>
+        </section>
+        <section class='max-w-6xl mx-auto px-6 py-12'>
+            <div class='grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-4'>
+                <a class="block bg-white rounded-lg shadow p-4 text-center card-transition" href="https://newyorkprofitpursuers.com/" target="_blank" rel="noopener noreferrer" data-aos="fade-up"><img src="assets/logos/new_york_profit.png" alt="New York Profit Pursuers logo" class="mx-auto h-28 object-contain">
+                    <h3 class="mt-3 font-semibold">New York Profit Pursuers</h3></a>
+                <a class="block bg-white rounded-lg shadow p-4 text-center card-transition" href="https://atlantarevenuerockstars.com/" target="_blank" rel="noopener noreferrer" data-aos="fade-up"><img src="assets/logos/revenue_rockstars.png" alt="Atlanta Revenue Rockstars logo" class="mx-auto h-28 object-contain">
+                    <h3 class="mt-3 font-semibold">Atlanta Revenue Rockstars</h3></a>
+                <a class="block bg-white rounded-lg shadow p-4 text-center card-transition" href="https://denverdealdynamos.com/" target="_blank" rel="noopener noreferrer" data-aos="fade-up"><img src="assets/logos/denver_deal.png" alt="Denver Deal Dynamos logo" class="mx-auto h-28 object-contain">
+                    <h3 class="mt-3 font-semibold">Denver Deal Dynamos</h3></a>
+                <a class="block bg-white rounded-lg shadow p-4 text-center card-transition" href="https://chicagosalessharks.com/" target="_blank" rel="noopener noreferrer" data-aos="fade-up"><img src="assets/logos/chicago_sales_sharks.png" alt="Chicago Sales Sharks logo" class="mx-auto h-28 object-contain">
+                    <h3 class="mt-3 font-semibold">Chicago Sales Sharks</h3></a>
+                <a class="block bg-white rounded-lg shadow p-4 text-center card-transition" href="https://texasdealmakersteam.com/" target="_blank" rel="noopener noreferrer" data-aos="fade-up"><img src="assets/logos/texas_deal_markers.png" alt="Texas Dealmakers logo" class="mx-auto h-28 object-contain">
+                    <h3 class="mt-3 font-semibold">Texas Dealmakers</h3></a>
+                <a class="block bg-white rounded-lg shadow p-4 text-center card-transition" href="https://dcsaleseagles.com/" target="_blank" rel="noopener noreferrer" data-aos="fade-up"><img src="assets/logos/dc_sales_eagles.png" alt="DC Sales Eagles logo" class="mx-auto h-28 object-contain">
+                    <h3 class="mt-3 font-semibold">DC Sales Eagles</h3></a>
+                <a class="block bg-white rounded-lg shadow p-4 text-center card-transition" href="https://miamirevenuerunners.com/" target="_blank" rel="noopener noreferrer" data-aos="fade-up"><img src="assets/logos/miami_reveue.png" alt="Miami Revenue Runners logo" class="mx-auto h-28 object-contain">
+                    <h3 class="mt-3 font-semibold">Miami Revenue Runners</h3></a>
+            </div>
+        </section>
+    </main>
+    <footer class="bg-white mt-12 border-t">
+        <div class="max-w-6xl mx-auto p-6 text-sm text-gray-600 flex flex-col md:flex-row justify-between items-center">
+            <div>&copy; SalesBets — Prototype</div>
+            <div class="mt-2 md:mt-0">Contact: <a class="text-indigo-600" href="mailto:hello@salesbets.com">hello@salesbets.com</a></div>
+        </div>
+    </footer>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

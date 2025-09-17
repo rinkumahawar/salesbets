@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang='en'>
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>SalesBets — Athletes</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+    <style>
+        body{font-family:'Poppins',sans-serif;}
+    </style>
+</head>
+
+<body class='bg-gray-50 text-gray-900'>
+    <header class="bg-gradient-to-b from-[#05102a] to-[#071635] text-white">
+        <div class="max-w-6xl mx-auto flex items-center justify-between p-4">
+            <a href="index.html" class="text-2xl font-bold text-orange-400">SalesBets</a>
+            <nav class="hidden lg:flex space-x-6" aria-label="Main navigation">
+                <a class="hover:underline" href="index.html">Home</a>
+                <a class="hover:underline" href="salesbets-athlete.html">Athletes</a>
+                <a class="hover:underline" href="teams.html">Teams</a>
+                <a class="hover:underline" href="apps.html">Apps</a>
+                <a class="hover:underline" href="ownership.html">Ownership</a>
+                <a class="hover:underline" href="contact.html">Contact</a>
+            </nav>
+            <div class="lg:hidden">
+                <button id="nav-toggle" class="px-3 py-2 bg-orange-400 text-white rounded">Menu</button>
+            </div>
+        </div>
+        <div id="nav-menu" class="hidden lg:hidden bg-[#0b1830]">
+            <div class="p-4 space-y-2">
+                <a class="block" href="index.html">Home</a>
+                <a class="block" href="salesbets-athlete.html">Athletes</a>
+                <a class="block" href="teams.html">Teams</a>
+                <a class="block" href="apps.html">Apps</a>
+                <a class="block" href="ownership.html">Ownership</a>
+                <a class="block" href="contact.html">Contact</a>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section class="hero-bg text-white" style="background-image:url('assets/hero.jpg')">
+            <div class="max-w-6xl mx-auto py-24 px-6">
+                <h1 class="text-4xl md:text-5xl font-extrabold" data-aos="fade-up">SalesBets Athlete</h1>
+                <p class="mt-4 text-lg text-gray-200 max-w-2xl" data-aos="fade-up" data-aos-delay="100"></p>
+                <div class="mt-6" data-aos="fade-up" data-aos-delay="200">
+                </div>
+            </div>
+        </section>
+        <section class='max-w-6xl mx-auto px-6 py-12'>
+            <h1 class='text-3xl font-bold mb-4' data-aos='fade-up'>SalesBets Athlete Program</h1>
+            <p class='text-gray-700 mb-6' data-aos='fade-up'>No-risk betting model: fans bet on whether SalesBets Athletes will hit their goals but never lose money.</p>
+            <div class='grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6'>
+                <article class="bg-white rounded shadow p-4 card-transition" data-aos="fade-up">
+                    <img src="assets/athletes/athlete-placeholder.png" alt="Athlete 1" class="w-full h-48 object-cover rounded">
+                    <h3 class="mt-3 font-semibold">Athlete 1</h3>
+                    <p class="text-sm text-gray-600">Position: Forward • Team: New York</p>
+                    <div class="mt-3">
+                        <div class="w-full bg-gray-200 rounded-full h-3">
+                            <div class="bg-orange-400 h-3 rounded-full" style="width:55%"></div>
+                        </div>
+                        <p class="text-xs text-gray-500 mt-2">Progress toward goal: 55%</p>
+                    </div>
+                    <a class="inline-block mt-3 px-3 py-2 bg-indigo-600 text-white rounded" href="#">View markets</a>
+                </article>
+
+                <article class="bg-white rounded shadow p-4 card-transition" data-aos="fade-up">
+                    <img src="assets/athletes/athlete-placeholder.png" alt="Athlete 2" class="w-full h-48 object-cover rounded">
+                    <h3 class="mt-3 font-semibold">Athlete 2</h3>
+                    <p class="text-sm text-gray-600">Position: Forward • Team: New York</p>
+                    <div class="mt-3">
+                        <div class="w-full bg-gray-200 rounded-full h-3">
+                            <div class="bg-orange-400 h-3 rounded-full" style="width:60%"></div>
+                        </div>
+                        <p class="text-xs text-gray-500 mt-2">Progress toward goal: 60%</p>
+                    </div>
+                    <a class="inline-block mt-3 px-3 py-2 bg-indigo-600 text-white rounded" href="#">View markets</a>
+                </article>
+
+                <article class="bg-white rounded shadow p-4 card-transition" data-aos="fade-up">
+                    <img src="assets/athletes/athlete-placeholder.png" alt="Athlete 3" class="w-full h-48 object-cover rounded">
+                    <h3 class="mt-3 font-semibold">Athlete 3</h3>
+                    <p class="text-sm text-gray-600">Position: Forward • Team: New York</p>
+                    <div class="mt-3">
+                        <div class="w-full bg-gray-200 rounded-full h-3">
+                            <div class="bg-orange-400 h-3 rounded-full" style="width:65%"></div>
+                        </div>
+                        <p class="text-xs text-gray-500 mt-2">Progress toward goal: 65%</p>
+                    </div>
+                    <a class="inline-block mt-3 px-3 py-2 bg-indigo-600 text-white rounded" href="#">View markets</a>
+                </article>
+
+                <article class="bg-white rounded shadow p-4 card-transition" data-aos="fade-up">
+                    <img src="assets/athletes/athlete-placeholder.png" alt="Athlete 4" class="w-full h-48 object-cover rounded">
+                    <h3 class="mt-3 font-semibold">Athlete 4</h3>
+                    <p class="text-sm text-gray-600">Position: Forward • Team: New York</p>
+                    <div class="mt-3">
+                        <div class="w-full bg-gray-200 rounded-full h-3">
+                            <div class="bg-orange-400 h-3 rounded-full" style="width:70%"></div>
+                        </div>
+                        <p class="text-xs text-gray-500 mt-2">Progress toward goal: 70%</p>
+                    </div>
+                    <a class="inline-block mt-3 px-3 py-2 bg-indigo-600 text-white rounded" href="#">View markets</a>
+                </article>
+
+                <article class="bg-white rounded shadow p-4 card-transition" data-aos="fade-up">
+                    <img src="assets/athletes/athlete-placeholder.png" alt="Athlete 5" class="w-full h-48 object-cover rounded">
+                    <h3 class="mt-3 font-semibold">Athlete 5</h3>
+                    <p class="text-sm text-gray-600">Position: Forward • Team: New York</p>
+                    <div class="mt-3">
+                        <div class="w-full bg-gray-200 rounded-full h-3">
+                            <div class="bg-orange-400 h-3 rounded-full" style="width:75%"></div>
+                        </div>
+                        <p class="text-xs text-gray-500 mt-2">Progress toward goal: 75%</p>
+                    </div>
+                    <a class="inline-block mt-3 px-3 py-2 bg-indigo-600 text-white rounded" href="#">View markets</a>
+                </article>
+
+                <article class="bg-white rounded shadow p-4 card-transition" data-aos="fade-up">
+                    <img src="assets/athletes/athlete-placeholder.png" alt="Athlete 6" class="w-full h-48 object-cover rounded">
+                    <h3 class="mt-3 font-semibold">Athlete 6</h3>
+                    <p class="text-sm text-gray-600">Position: Forward • Team: New York</p>
+                    <div class="mt-3">
+                        <div class="w-full bg-gray-200 rounded-full h-3">
+                            <div class="bg-orange-400 h-3 rounded-full" style="width:80%"></div>
+                        </div>
+                        <p class="text-xs text-gray-500 mt-2">Progress toward goal: 80%</p>
+                    </div>
+                    <a class="inline-block mt-3 px-3 py-2 bg-indigo-600 text-white rounded" href="#">View markets</a>
+                </article>
+            </div>
+            <div class='mt-8 bg-white p-6 rounded shadow' data-aos='fade-up'>
+                <h2 class='font-semibold'>How it works</h2>
+                <ol class='list-decimal ml-6 mt-2 text-gray-700'>
+                    <li>Pick an athlete and a measurable goal (e.g., 3 goals this month).</li>
+                    <li>Place a stake — if the athlete hits the goal you win a payout.</li>
+                    <li>If the athlete misses, receive a refund or platform credit — no net loss.</li>
+                </ol>
+            </div>
+        </section>
+    </main>
+    <footer class="bg-white mt-12 border-t">
+        <div class="max-w-6xl mx-auto p-6 text-sm text-gray-600 flex flex-col md:flex-row justify-between items-center">
+            <div>&copy; SalesBets — Prototype</div>
+            <div class="mt-2 md:mt-0">Contact: <a class="text-indigo-600" href="mailto:hello@salesbets.com">hello@salesbets.com</a></div>
+        </div>
+    </footer>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

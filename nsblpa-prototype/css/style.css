@@ -1,0 +1,6 @@
+
+/* Extras */
+.hero-bg{background-size:cover;background-position:center;}
+.counter{font-weight:700;}
+.card-transition{transition:transform .2s ease, box-shadow .2s ease;}
+.card-transition:hover{transform:translateY(-6px); box-shadow:0 10px 25px rgba(2,6,23,0.12);}
